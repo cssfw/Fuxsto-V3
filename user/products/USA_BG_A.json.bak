@@ -1,0 +1,16 @@
+{
+    "name": "美国5G 流媒体",
+    "onid": "待定",
+    "have": -1,
+    "fid": "云服务器[[996]]",
+    "sid": "流媒体[[999]]",
+    "nid": "1",
+    "describe": "<code>CPU:<\/code><kbd>1核<\/kbd><br><code>内存:<\/code><kbd>1024MB<\/kbd><br><code>硬盘:<\/code><kbd>5G SSD<\/kbd><br><code>带宽:<\/code><kbd>5000Mbps<\/kbd><br><code>流量:<\/code><kbd>2000G<\/kbd><br><code>IP:<\/code><kbd>独立一个IPV4<\/kbd><br><code>周期:<\/code><kbd>30天<\/kbd>",
+    "mod": "待定",
+    "token": 5000,
+    "bi": 0,
+    "star": 10,
+    "day": 1,
+    "auto": 1,
+    "hidden": 0
+}

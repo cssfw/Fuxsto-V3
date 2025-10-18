@@ -1,0 +1,11 @@
+{
+    "name": "美国大带宽NAT",
+    "have": -1,
+    "describe": "<code>CPU<\/code><kbd>1核<\/kbd><br><code>内存<\/code><kbd>0.5G<\/kbd><br><code>硬盘<\/code><kbd>4G<\/kbd><br><code>带宽<\/code><kbd>50Mbps<\/kbd><br><code>端口<\/code><kbd>10个<\/kbd><br><code>系统<\/code><kbd>Centos 9 Stream<\/kbd><br><code>防御<\/code><kbd>100Gbps<\/kbd><br><code>BBR<\/code><kbd>默认开启<\/kbd><br>",
+    "mod": "usa_1",
+    "bi": 0,
+    "star": 0,
+    "day": 0,
+    "auto": 0,
+    "hidden": 0
+}

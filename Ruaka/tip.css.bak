@@ -1,0 +1,47 @@
+        .rk-tip-in {
+                bottom:30px;
+                right:10px;
+            animation: rki 1s ease;
+        }
+
+        @keyframes rki {
+            0% {
+                right:-520px;
+                bottom:50px;
+            }
+            40% {                
+                right:10px;
+                bottom:50px;
+            }
+            60 %{       
+                right:10px;
+                bottom:-10px;
+            
+            }
+            100 %{       
+                right:10px;
+                bottom:10px;
+            
+            }
+        }
+
+        .rk-tip-out {
+            right:-520px;
+            bottom:-110px;
+            animation: rko 1s ease;
+        }
+
+        @keyframes rko {
+            0% {
+                bottom:30px;
+                right:10px;
+            }
+            50% {
+                bottom:-20px;
+                right:10px;
+            }
+            100% {
+                bottom:110px;
+                right:-520px;
+            }
+        }

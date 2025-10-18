@@ -1,0 +1,15 @@
+{
+    "name": "香港公益虚拟主机",
+    "onid": "香港公益虚拟主机",
+    "have": 0,
+    "fid": "公益产品[[999]]",
+    "sid": "虚拟主机[[999]]",
+    "nid": "1",
+    "describe": "<code>空间:<\/code><kbd>800MB<\/kbd><br><code>SQL:<\/code><kbd>100MB<\/kbd><br><code>域名配额:<\/code><kbd>10个<\/kbd><br><code>面板:<\/code><kbd>EasyPanal<\/kbd><br><code>防御:<\/code><kbd>0Gbps<\/kbd><br><code>周期:<\/code><kbd>30天<\/kbd>",
+    "mod": "ep1",
+    "bi": 1500,
+    "star": 0,
+    "day": 30,
+    "auto": 1,
+    "hidden": 0
+}

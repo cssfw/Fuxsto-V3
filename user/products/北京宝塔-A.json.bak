@@ -1,0 +1,13 @@
+{
+    "name": "北京宝塔主机-A",
+    "have": 50,
+    "describe": "<code>空间:<\/code><kbd>500MB<\/kbd><br><code>SQL:<\/code><kbd>100MB<\/kbd><br><code>域名配额:<\/code><kbd>10个<\/kbd><br><code>面板:<\/code><kbd>MNBT<\/kbd><br><code>防御:<\/code><kbd>5.2Gbps<\/kbd><br><code>周期:<\/code><kbd>30天<\/kbd>",
+    "mod": "mnbt_3",
+    "bi": 1000,
+    "star": 0,
+    "day": 30,
+    "websize": 500,
+    "sqlsize": 100,
+    "ymbds": 10,
+    "hidden": 0
+}

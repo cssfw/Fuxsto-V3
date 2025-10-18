@@ -1,0 +1,16 @@
+{
+    "name": "香港🇭🇰高速主机-A",
+    "onid": "hk_ep_a",
+    "have": 0,
+    "fid": "虚拟主机[[998]]",
+    "sid": "香港地区[[999]]",
+    "nid": "1",
+    "describe": "<code>空间:<\/code><kbd>1024MB<\/kbd><br><code>SQL:<\/code><kbd>200MB<\/kbd><br><code>计划任务:<\/code><kbd>2条<\/kbd><br><code>子目录:<\/code><kbd>20个<\/kbd><br><code>面板:<\/code><kbd>EasyPanal<\/kbd><br><code>防御:<\/code><kbd>5.2Gbps<\/kbd><br><code>周期:<\/code><kbd>30天<\/kbd>",
+    "mod": "hk_ep",
+    "ptid": 1,
+    "bi": 0,
+    "star": 1,
+    "day": 30,
+    "auto": 1,
+    "hidden": 0
+}

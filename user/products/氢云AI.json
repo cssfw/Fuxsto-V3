@@ -1,0 +1,16 @@
+{
+    "name": "氢云Chat 5000Token",
+    "onid": "ai_chat_5000",
+    "have": 99999997,
+    "fid": "氢云AI[[997]]",
+    "sid": "Token[[999]]",
+    "nid": "1",
+    "describe": "<code>Token:<\/code><kbd>5000<\/kbd><br>周期:<\/code><kbd>一次性<\/kbd>",
+    "mod": "ai_chat",
+    "token": 5000,
+    "bi": 0,
+    "star": 1,
+    "day": 1,
+    "auto": 1,
+    "hidden": 0
+}
